@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SDC | Skill Development Cell</title>
+    <link rel="stylesheet" href="./styles.css">
+
+    <style>
+        body {
+            background-color: #ffffff;
+            color: #1f2937;
+        }
+
+        /* Visible grid background */
+        .bg-grid {
+            background-color: #ffffff;
+            background-image: 
+                linear-gradient(to right, #d1d5db 1px, transparent 1px),
+                linear-gradient(to bottom, #d1d5db 1px, transparent 1px);
+            background-size: 50px 50px;
+            background-position: center top;
+        }
+
+        /* Soft shadows matching the screenshot */
+        .soft-shadow {
+            box-shadow: 0 10px 40px -10px rgba(0, 0, 0, 0.08);
+        }
+
+        /* Scroll Animation Classes */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.5, 0, 0, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .text-gradient {
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-image: linear-gradient(to right, #25bbed, #3b82f6);
+        }
+    </style>
+</head>
+<body class="antialiased overflow-x-hidden selection:bg-brand-cyan selection:text-white">
+
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md border-b border-gray-100 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full border-2 border-brand-cyan flex items-center justify-center font-bold text-brand-dark bg-white">
+                    <span class="text-xs">SDC</span>
+                </div>
+                <span class="font-bold text-xl tracking-tight text-brand-blue">SDC</span>
+            </div>
+            <div class="hidden md:flex gap-8 text-sm font-semibold text-gray-600">
+                <a href="#" class="text-brand-dark">Home</a>
+                <a href="#about" class="hover:text-brand-cyan transition-colors">About</a>
+                <a href="#programs" class="hover:text-brand-cyan transition-colors">Programs</a>
+                <a href="#achievements" class="hover:text-brand-cyan transition-colors">Achievements</a>
+            </div>
+            <a href="#join" class="bg-brand-blue hover:bg-blue-600 text-white font-medium px-6 py-2.5 rounded-xl transition-all shadow-md hover:shadow-lg">
+                Join Now
+            </a>
+        </div>
+    </nav>
+
+    <section class="relative min-h-screen flex items-center justify-center pt-24 pb-12 bg-grid overflow-hidden">
+        <div class="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-cyan-100/60 rounded-full blur-[80px] -z-10"></div>
+        
+        <div class="max-w-5xl mx-auto px-6 text-center reveal">
+            
+            <div class="mx-auto w-32 h-32 mb-8 relative flex items-center justify-center">
+                <div class="absolute inset-0 w-full h-full rounded-full bg-brand-cyan opacity-50 blur-[40px] transform scale-125 z-0"></div>
+
+                <div class="relative w-full h-full rounded-full bg-white flex items-center justify-center soft-shadow z-10 border border-gray-100">
+                    <div class="text-center leading-tight">
+                        <span class="font-extrabold text-3xl tracking-tighter text-brand-dark block">SDC</span>
+                        <span class="text-[8px] font-bold text-gray-500 uppercase tracking-widest">Skill Development Cell</span>
+                    </div>
+                </div>
+            </div>
+
+            <h1 class="text-5xl md:text-[5.5rem] font-extrabold tracking-tight mb-6 leading-tight text-brand-dark">
+                Your Gateway to <br/>
+                <span class="text-gradient">Future-Ready Skills</span>
+            </h1>
+            <p class="text-lg md:text-xl text-brand-gray max-w-2xl mx-auto mb-10 leading-relaxed font-medium">
+                Helping students become industry-ready through skills, mentorship & real-world exposure
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center mb-20">
+                <a href="#join" class="flex items-center gap-2 bg-gradient-to-r from-brand-cyan to-brand-blue text-white font-semibold px-8 py-3.5 rounded-xl hover:scale-105 transition-transform shadow-[0_4px_14px_0_rgba(37,187,237,0.39)]">
+                    Join SDC 
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </a>
+                <a href="#programs" class="flex items-center gap-2 bg-white text-brand-dark border border-cyan-200 font-semibold px-8 py-3.5 rounded-xl hover:bg-gray-50 transition-colors soft-shadow relative z-10">
+                    Explore Programs
+                    <svg class="w-4 h-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                </a>
+            </div>
+
+            <div class="flex flex-wrap justify-center gap-6 max-w-4xl mx-auto relative z-10">
+                <div class="bg-white px-10 py-8 rounded-3xl text-center soft-shadow w-64 border border-gray-100">
+                    <h3 class="text-[2.75rem] font-bold text-brand-cyan mb-1 leading-none">117+</h3>
+                    <p class="text-brand-gray text-sm font-medium">Active Members</p>
+                </div>
+                <div class="bg-white px-10 py-8 rounded-3xl text-center soft-shadow w-64 border border-gray-100">
+                    <h3 class="text-[2.75rem] font-bold text-brand-cyan mb-1 leading-none">50+</h3>
+                    <p class="text-brand-gray text-sm font-medium">Events Hosted</p>
+                </div>
+                <div class="bg-white px-10 py-8 rounded-3xl text-center soft-shadow w-64 border border-gray-100">
+                    <h3 class="text-[2.75rem] font-bold text-brand-blue mb-1 leading-none">Global</h3>
+                    <p class="text-brand-gray text-sm font-medium">National Reach</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 bg-white border-t border-gray-100 relative">
+        <div class="max-w-7xl mx-auto px-6 reveal">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-brand-dark mb-4">Bridging the Gap</h2>
+                <p class="text-brand-gray text-lg">Why the Skill Development Cell exists</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="p-10 rounded-3xl bg-red-50/50 border border-red-100">
+                    <div class="flex items-center gap-4 mb-8">
+                        <div class="w-12 h-12 rounded-full bg-red-100 flex items-center justify-center text-red-500">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900">The Complication</h3>
+                    </div>
+                    <ul class="space-y-8">
+                        <li class="flex gap-6 items-start">
+                            <span class="text-4xl font-extrabold text-red-400 w-20 leading-none">90%</span>
+                            <p class="text-gray-600 font-medium">Students lack job-ready skills, mentors, and real project exposure.</p>
+                        </li>
+                        <li class="flex gap-6 items-start">
+                            <span class="text-4xl font-extrabold text-red-400 w-20 leading-none">85%</span>
+                            <p class="text-gray-600 font-medium">Have no professional network, while 75% of jobs come via referrals.</p>
+                        </li>
+                        <li class="flex gap-6 items-start">
+                            <span class="text-4xl font-extrabold text-red-400 w-20 leading-none">70%</span>
+                            <p class="text-gray-600 font-medium">Realize too late during placements they have weak resumes and low confidence.</p>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="p-10 rounded-3xl bg-blue-50/50 border border-blue-100 relative">
+                    <div class="absolute inset-0 w-full h-full bg-brand-cyan opacity-5 blur-[50px] rounded-3xl"></div>
+                    <div class="relative z-10">
+                        <div class="flex items-center gap-4 mb-8">
+                            <div class="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center text-brand-blue">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            </div>
+                            <h3 class="text-2xl font-bold text-gray-900">The SDC Solution</h3>
+                        </div>
+                        <ul class="space-y-6">
+                            <li class="bg-white/80 backdrop-blur-sm p-6 rounded-2xl shadow-sm border border-gray-50">
+                                <h4 class="font-bold text-brand-blue mb-2 text-lg">Skills & Mentorship</h4>
+                                <p class="text-gray-600">Students gain practical skills with clear career guidance from industry experts.</p>
+                            </li>
+                            <li class="bg-white/80 backdrop-blur-sm p-6 rounded-2xl shadow-sm border border-gray-50">
+                                <h4 class="font-bold text-brand-blue mb-2 text-lg">Network & Exposure</h4>
+                                <p class="text-gray-600">Access to alumni, industry insights, and real collaborative opportunities.</p>
+                            </li>
+                            <li class="bg-white/80 backdrop-blur-sm p-6 rounded-2xl shadow-sm border border-gray-50">
+                                <h4 class="font-bold text-brand-blue mb-2 text-lg">Confidence & Outcomes</h4>
+                                <p class="text-gray-600">Stronger communication, interview readiness, and overall placement success.</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-brand-light border-y border-gray-200">
+        <div class="max-w-7xl mx-auto px-6 reveal">
+            <div class="grid lg:grid-cols-3 gap-12">
+                <div class="lg:col-span-1">
+                    <h2 class="text-3xl font-extrabold text-brand-dark mb-4">How We Operate</h2>
+                    <p class="text-brand-gray mb-8 leading-relaxed">SDC is structured like a professional organization, giving students early exposure to corporate hierarchies and departmental responsibilities.</p>
+                    <div class="space-y-5">
+                        <div class="flex items-center gap-4 text-gray-800 font-semibold">
+                            <div class="w-8 h-8 rounded-full bg-cyan-100 flex items-center justify-center text-brand-cyan">✓</div>
+                            Capability Over Certification
+                        </div>
+                        <div class="flex items-center gap-4 text-gray-800 font-semibold">
+                            <div class="w-8 h-8 rounded-full bg-cyan-100 flex items-center justify-center text-brand-cyan">✓</div>
+                            Learning by Doing Model
+                        </div>
+                        <div class="flex items-center gap-4 text-gray-800 font-semibold">
+                            <div class="w-8 h-8 rounded-full bg-cyan-100 flex items-center justify-center text-brand-cyan">✓</div>
+                            Industry Exposure in College
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="lg:col-span-2 grid sm:grid-cols-3 gap-6">
+                    <div class="bg-white p-8 rounded-3xl soft-shadow flex flex-col border border-gray-100">
+                        <div class="w-12 h-12 rounded-2xl bg-blue-50 text-brand-blue flex items-center justify-center mb-6">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                        </div>
+                        <h4 class="font-bold text-xl text-brand-dark mb-3">Admin</h4>
+                        <p class="text-gray-500 leading-relaxed">Operations, execution, event logistics, and on-ground management.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-3xl soft-shadow flex flex-col border border-gray-100 relative overflow-hidden">
+                        <div class="absolute inset-0 w-full h-full bg-brand-cyan opacity-5 blur-[30px] rounded-3xl"></div>
+                        <div class="relative z-10">
+                            <div class="w-12 h-12 rounded-2xl bg-cyan-50 text-brand-cyan flex items-center justify-center mb-6">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
+                            </div>
+                            <h4 class="font-bold text-xl text-brand-dark mb-3">Knowledge</h4>
+                            <p class="text-gray-500 leading-relaxed">Academic core, session design, topic ideation, and speaker curation.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white p-8 rounded-3xl soft-shadow flex flex-col border border-gray-100 relative overflow-hidden">
+                        <div class="absolute inset-0 w-full h-full bg-brand-blue opacity-5 blur-[30px] rounded-3xl"></div>
+                        <div class="relative z-10">
+                            <div class="w-12 h-12 rounded-2xl bg-indigo-50 text-indigo-500 flex items-center justify-center mb-6">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 3.055A9.001 9.001 0 1020.945 13H11V3.055z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.488 9H15V3.512A9.025 9.025 0 0120.488 9z"></path></svg>
+                            </div>
+                            <h4 class="font-bold text-xl text-brand-dark mb-3">Marketing</h4>
+                            <p class="text-gray-500 leading-relaxed">Outreach, visibility, event promotion, branding, and social media.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="programs" class="py-24 bg-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 reveal">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-brand-dark mb-4 relative z-10">Annual Strategy & Domains</h2>
+                <p class="text-brand-gray text-lg relative z-10">A structured ecosystem that enhances analytical thinking and professional readiness.</p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mb-20 relative z-10">
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 border-l-4 border-l-brand-cyan">
+                    <h3 class="text-3xl font-extrabold text-brand-dark mb-1">10+</h3>
+                    <p class="text-sm text-gray-500 uppercase tracking-wider font-semibold">KSS Sessions</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 border-l-4 border-l-brand-blue">
+                    <h3 class="text-3xl font-extrabold text-brand-dark mb-1">2</h3>
+                    <p class="text-sm text-gray-500 uppercase tracking-wider font-semibold">Flagship Events</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 border-l-4 border-l-indigo-400">
+                    <h3 class="text-3xl font-extrabold text-brand-dark mb-1">Multiple</h3>
+                    <p class="text-sm text-gray-500 uppercase tracking-wider font-semibold">Guidance Sessions</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 border-l-4 border-l-cyan-500">
+                    <h3 class="text-3xl font-extrabold text-brand-dark mb-1">1</h3>
+                    <p class="text-sm text-gray-500 uppercase tracking-wider font-semibold">Live Industry Project</p>
+                </div>
+            </div>
+
+            <div class="text-center mb-10 relative z-10">
+                <h3 class="text-2xl font-bold text-brand-dark">Know Your Field</h3>
+            </div>
+            <div class="grid md:grid-cols-4 gap-8 relative z-10">
+                <div class="bg-white p-8 rounded-3xl soft-shadow border border-gray-50 hover:-translate-y-1 transition-all cursor-pointer group">
+                    <h4 class="text-xl font-bold text-brand-cyan mb-3 transition-colors group-hover:text-cyan-600">Consulting</h4>
+                    <p class="text-gray-600 leading-relaxed">Business problem-solving, strategy framework design, and operations optimization.</p>
+                </div>
+                <div class="bg-white p-8 rounded-3xl soft-shadow border border-gray-50 hover:-translate-y-1 transition-all cursor-pointer group">
+                    <h4 class="text-xl font-bold text-brand-blue mb-3 transition-colors group-hover:text-blue-700">Finance</h4>
+                    <p class="text-gray-600 leading-relaxed">Financial modeling, investments analysis, corporate finance, and risk planning.</p>
+                </div>
+                <div class="bg-white p-8 rounded-3xl soft-shadow border border-gray-50 hover:-translate-y-1 transition-all cursor-pointer group">
+                    <h4 class="text-xl font-bold text-indigo-500 mb-3 transition-colors group-hover:text-indigo-700">Marketing</h4>
+                    <p class="text-gray-600 leading-relaxed">Brand strategy, consumer insights, market research, and growth advertising.</p>
+                </div>
+                <div class="bg-white p-8 rounded-3xl soft-shadow border border-gray-50 hover:-translate-y-1 transition-all cursor-pointer group">
+                    <h4 class="text-xl font-bold text-cyan-600 mb-3 transition-colors group-hover:text-cyan-800">HR & Analytics</h4>
+                    <p class="text-gray-600 leading-relaxed">Talent management, recruitment strategies, and data-driven HR analytics.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="achievements" class="py-24 bg-brand-light border-y border-gray-200 relative overflow-hidden">
+        <div class="absolute inset-0 w-full h-full bg-gradient-to-b from-transparent via-cyan-50/20 to-transparent"></div>
+        <div class="max-w-7xl mx-auto px-6 reveal relative z-10">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 border-b border-gray-200 pb-8">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-extrabold text-brand-dark mb-4">Excellence Recognized</h2>
+                    <p class="text-brand-gray text-lg max-w-2xl">Our members consistently demonstrate exceptional analytical capabilities, securing top ranks at premier national institutions.</p>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-10 rounded-3xl soft-shadow border border-gray-100 relative overflow-hidden group hover:border-brand-cyan transition-colors">
+                    <div class="absolute inset-0 w-full h-full bg-brand-cyan opacity-0 blur-[40px] rounded-3xl group-hover:opacity-10 transition-opacity"></div>
+                    <div class="relative z-10">
+                        <span class="text-xs font-bold text-brand-cyan tracking-widest uppercase mb-3 block">IIM Calcutta</span>
+                        <h3 class="text-2xl font-bold text-brand-dark mb-3 leading-tight">The Pivot Point Challenge</h3>
+                        <p class="text-brand-blue font-bold text-lg mb-2">National Rank 3</p>
+                        <p class="text-gray-500 font-medium">Prize Pool: ₹15k</p>
+                    </div>
+                </div>
+
+                <div class="bg-white p-10 rounded-3xl soft-shadow border border-gray-100 relative overflow-hidden group hover:border-brand-blue transition-colors">
+                    <div class="absolute inset-0 w-full h-full bg-brand-blue opacity-0 blur-[40px] rounded-3xl group-hover:opacity-10 transition-opacity"></div>
+                    <div class="relative z-10">
+                        <span class="text-xs font-bold text-brand-blue tracking-widest uppercase mb-3 block">Delhi Technological Univ.</span>
+                        <h3 class="text-2xl font-bold text-brand-dark mb-3 leading-tight">Marketing Maverick</h3>
+                        <p class="text-brand-blue font-bold text-lg mb-2">National Finalist</p>
+                        <p class="text-gray-500 font-medium">Out of 600+ Registrations</p>
+                    </div>
+                </div>
+
+                <div class="bg-white p-10 rounded-3xl soft-shadow border border-gray-100 relative overflow-hidden group hover:border-indigo-500 transition-colors">
+                    <div class="absolute inset-0 w-full h-full bg-indigo-500 opacity-0 blur-[40px] rounded-3xl group-hover:opacity-10 transition-opacity"></div>
+                    <div class="relative z-10">
+                        <span class="text-xs font-bold text-indigo-500 tracking-widest uppercase mb-3 block">Lady Shri Ram College</span>
+                        <h3 class="text-2xl font-bold text-brand-dark mb-3 leading-tight">Eco Prayog & Monopoly</h3>
+                        <p class="text-brand-blue font-bold text-lg mb-2">National Finalists</p>
+                        <p class="text-gray-500 font-medium">Out of 1100+ Registrations</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-12 bg-white p-8 rounded-3xl soft-shadow flex flex-col md:flex-row items-center justify-between gap-6 border border-gray-100 border-l-4 border-l-brand-cyan">
+                <div>
+                    <h4 class="font-bold text-xl text-brand-dark mb-2">Collaboration with SIIF (SSCBS Innovation & Incubation Foundation)</h4>
+                    <p class="text-gray-600">Providing students with structured internships, live projects, and entrepreneurial mentorship.</p>
+                </div>
+                <button class="shrink-0 bg-blue-50 text-brand-blue font-semibold px-6 py-3 rounded-xl hover:bg-blue-100 transition-colors">
+                    Learn More
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section id="mentors" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6 reveal">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-brand-dark mb-4">Guided by Excellence</h2>
+                <p class="text-brand-gray text-lg">Bridging the gap between academic brilliance and professional readiness under expert institutional guidance.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-12">
+                <div class="text-center group">
+                    <div class="relative w-32 h-32 mx-auto mb-6">
+                        <div class="absolute inset-0 w-full h-full bg-brand-cyan opacity-0 blur-[30px] rounded-full group-hover:opacity-30 transition-opacity z-0"></div>
+                        <div class="relative w-32 h-32 rounded-full bg-gray-50 border border-gray-200 flex items-center justify-center shadow-md overflow-hidden z-10 group-hover:border-brand-cyan transition-colors">
+                             <svg class="w-12 h-12 text-gray-400 group-hover:text-brand-cyan transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path></svg>
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-dark mb-1">Dr. Poonam Verma</h3>
+                    <p class="text-xs text-brand-cyan font-bold uppercase tracking-widest mb-4">Professor-Principal, SSCBS</p>
+                    <p class="text-gray-600 leading-relaxed px-4">Over three decades of academic excellence, guiding over 100 acclaimed projects and transforming institutions into global centers of learning.</p>
+                </div>
+
+                <div class="text-center group">
+                    <div class="relative w-32 h-32 mx-auto mb-6">
+                        <div class="absolute inset-0 w-full h-full bg-brand-cyan opacity-0 blur-[30px] rounded-full group-hover:opacity-30 transition-opacity z-0"></div>
+                        <div class="relative w-32 h-32 rounded-full bg-gray-50 border border-gray-200 flex items-center justify-center shadow-md overflow-hidden z-10 group-hover:border-brand-cyan transition-colors">
+                            <svg class="w-12 h-12 text-gray-400 group-hover:text-brand-cyan transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path></svg>
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-dark mb-1">Dr. Deepak Tiwari</h3>
+                    <p class="text-xs text-brand-cyan font-bold uppercase tracking-widest mb-4">Training & Placement Officer</p>
+                    <p class="text-gray-600 leading-relaxed px-4">A decade of expertise in corporate relations, successfully onboarding 200+ elite firms and serving as a dedicated Career Counselor.</p>
+                </div>
+
+                <div class="text-center group">
+                    <div class="relative w-32 h-32 mx-auto mb-6">
+                        <div class="absolute inset-0 w-full h-full bg-brand-cyan opacity-0 blur-[30px] rounded-full group-hover:opacity-30 transition-opacity z-0"></div>
+                        <div class="relative w-32 h-32 rounded-full bg-gray-50 border border-gray-200 flex items-center justify-center shadow-md overflow-hidden z-10 group-hover:border-brand-cyan transition-colors">
+                            <svg class="w-12 h-12 text-gray-400 group-hover:text-brand-cyan transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path></svg>
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-dark mb-1">Dr. Amit Kumar</h3>
+                    <p class="text-xs text-brand-cyan font-bold uppercase tracking-widest mb-4">Assistant Professor & Dir. SIIF</p>
+                    <p class="text-gray-600 leading-relaxed px-4">Brings extensive academic expertise from prestigious institutions to drive innovation, entrepreneurship, and student growth.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="join" class="py-24 relative overflow-hidden bg-white border-t border-gray-100">
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent to-cyan-50/50 z-0"></div>
+        <div class="absolute inset-0 w-full h-full bg-brand-cyan opacity-5 blur-[100px] rounded-full transform scale-150 z-0"></div>
+        <div class="max-w-4xl mx-auto px-6 text-center relative z-10 reveal">
+            <h2 class="text-4xl md:text-[3.5rem] font-extrabold tracking-tight mb-6 leading-tight text-brand-dark relative z-10">
+                Join us. Build skills. <br/> <span class="text-gradient">Grow with SDC.</span>
+            </h2>
+            <p class="text-lg text-gray-600 mb-10 max-w-2xl mx-auto relative z-10">
+                Transform your theoretical knowledge into practical capability. Connect with industry experts, tackle live projects, and secure your professional future today.
+            </p>
+            <button class="bg-brand-blue text-white font-bold text-lg px-12 py-4 rounded-xl hover:bg-blue-600 hover:-translate-y-1 transition-all shadow-xl shadow-blue-500/20 relative z-10">
+                Apply for Membership
+            </button>
+        </div>
+    </section>
+
+    <footer class="bg-gray-50 border-t border-gray-200 pt-16 pb-8 relative z-10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center mb-8 gap-6">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-full bg-white border-2 border-brand-cyan flex items-center justify-center font-bold text-brand-dark text-xs">
+                        SDC
+                    </div>
+                    <span class="font-bold text-xl tracking-tight text-brand-dark">Skill Development Cell</span>
+                </div>
+                <div class="flex gap-8 text-sm font-semibold text-gray-600">
+                    <a href="#" class="hover:text-brand-cyan transition-colors">Home</a>
+                    <a href="#about" class="hover:text-brand-cyan transition-colors">About</a>
+                    <a href="#programs" class="hover:text-brand-cyan transition-colors">Programs</a>
+                    <a href="#" class="hover:text-brand-cyan transition-colors">Contact</a>
+                </div>
+            </div>
+            <div class="text-center md:text-left text-gray-500 text-sm flex flex-col md:flex-row justify-between border-t border-gray-200 pt-8">
+                <p>&copy; 2026 Skill Development Cell. All rights reserved.</p>
+                <p class="mt-2 md:mt-0 font-medium">Shaheed Sukhdev College of Business Studies (SSCBS)</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Navbar shadow effect on scroll
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 20) {
+                nav.classList.add('shadow-sm', 'bg-white/95');
+                nav.classList.remove('bg-white/90');
+            } else {
+                nav.classList.remove('shadow-sm', 'bg-white/95');
+                nav.classList.add('bg-white/90');
+            }
+        });
+
+        // Intersection Observer for scroll animations
+        const revealElements = document.querySelectorAll('.reveal');
+        
+        const revealCallback = (entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    observer.unobserve(entry.target); // Run once
+                }
+            });
+        };
+
+        const revealOptions = {
+            threshold: 0.1,
+            rootMargin: "0px 0px -50px 0px"
+        };
+
+        const revealObserver = new IntersectionObserver(revealCallback, revealOptions);
+
+        revealElements.forEach(el => {
+            revealObserver.observe(el);
+        });
+        
+        // Trigger immediately for elements already in viewport on load
+        setTimeout(() => {
+            revealElements.forEach(el => {
+                const rect = el.getBoundingClientRect();
+                if(rect.top < window.innerHeight) {
+                    el.classList.add('active');
+                }
+            });
+        }, 100);
+    </script>
+</body>
+</html>
